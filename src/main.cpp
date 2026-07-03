@@ -17,6 +17,12 @@ int main() {
     } else if(userInp.substr(0,5) == "echo "){
       std::string echoInp = userInp.substr(5);
       std::cout << echoInp << "\n";
+    } else if(userInp.substr(0,5) == "type "){
+      if(userInp.substr(5)=="echo" || userInp.substr(5)=="exit"){
+        std::cout << userInp.substr(5) << " is a shell builtin\n";
+      } else {
+        std::cout << userInp.substr(5) << ": not found\n";
+      }
     }
     else{
       std::cout << userInp << ": " << "command not found" << std::endl;
