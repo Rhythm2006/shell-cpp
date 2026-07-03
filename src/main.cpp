@@ -7,15 +7,17 @@ int main() {
   std::cerr << std::unitbuf;
 
   // TODO: Uncomment the code below to pass the first stage
-  
 
-  std::string userInp;
-  bool shellRun = true;
-
-  while(shellRun){
+  while(true){
     std::cout << "$ ";
+    std::string userInp;
     std::getline(std::cin,userInp);
-    std::cout << userInp << ": " << "command not found" << std::endl;
+    if(userInp == "exit"){
+      break;
+    } else{
+      std::cout << userInp << ": " << "command not found" << std::endl;
+    }
+    
   }
    
 }
