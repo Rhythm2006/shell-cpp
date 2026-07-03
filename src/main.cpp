@@ -64,7 +64,7 @@ int main() {
         std::string isExec = findExecutable(userInp.substr(5));
 
         if(isExec != ""){
-          std:: cout << isExec;
+          std:: cout << userInp.substr(5) << " is " <<isExec;
         } else {
           std::cout << userInp.substr(5) <<": not found\n";
         }
