@@ -8,4 +8,7 @@ int main() {
 
   // TODO: Uncomment the code below to pass the first stage
   std::cout << "$ ";
+  std::string userInp;
+  std::cin >> userInp;
+  std::cout << userInp << ": " << "command not found"; 
 }
