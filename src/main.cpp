@@ -14,7 +14,11 @@ int main() {
     std::getline(std::cin,userInp);
     if(userInp == "exit"){
       break;
-    } else{
+    } else if(userInp.substr(0,5) == "echo "){
+      std::string echoInp = userInp.substr(5);
+      std::cout << echoInp << "\n";
+    }
+    else{
       std::cout << userInp << ": " << "command not found" << std::endl;
     }
     
